@@ -1,0 +1,17 @@
+\begin{tabular}{rlllrrrllrrrrrlrr}
+\toprule
+stage & experiment & status & note & steps & batch\_size & seed & gpu & torch\_version & tokens & tokens\_per\_second & peak\_memory\_gib & elapsed\_time & warmup\_seconds & precision & speedup & memory\_reduction\_pct \\
+\midrule
+0 & vanilla\_fp32 & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 50353.0338 & 3.4290 & 32.5383 & 2.2313 & fp32 & 1.0000 & 0.0000 \\
+1 & lazy\_mask & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 49563.1219 & 3.4290 & 33.0568 & 1.7170 & fp32 & 0.9843 & 0.0000 \\
+2 & tf32 & unsupported & TF32 indisponível neste hardware; a flag não produz aceleração. & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 48602.3394 & 3.4290 & 33.7103 & 1.6689 & fp32 & 0.9652 & 0.0000 \\
+3 & adamw\_fused & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 48650.8405 & 3.4290 & 33.6767 & 1.6769 & fp32 & 0.9662 & -0.0008 \\
+4 & pinned\_memory & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 48113.6257 & 3.4290 & 34.0527 & 1.6920 & fp32 & 0.9555 & -0.0008 \\
+5 & mixed\_precision & ok & Sem bf16 nativo (ex.: T4): fp16 com GradScaler. & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 84986.2033 & 2.7020 & 19.2784 & 1.0960 & fp16 & 1.6878 & 21.2022 \\
+6 & native\_norm\_gelu & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 134834.2193 & 2.1864 & 12.1512 & 0.6159 & fp16 & 2.6778 & 36.2368 \\
+7 & sdpa & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 173343.3846 & 1.9669 & 9.4518 & 0.7549 & fp16 & 3.4426 & 42.6376 \\
+8 & compile & ok & NaN & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 199037.9676 & 1.9357 & 8.2316 & 29.8069 & fp16 & 3.9528 & 43.5489 \\
+9 & vocab\_multiple\_64 & no\_op & 16000 já é múltiplo de 64; nenhum token adicional. & 200 & 32 & 123 & Tesla T4 & 2.14.1+cu130 & 1638400 & 197261.3105 & 1.9357 & 8.3057 & 1.3949 & fp16 & 3.9176 & 43.5489 \\
+10 & larger\_batch & ok & NaN & 200 & 128 & 123 & Tesla T4 & 2.14.1+cu130 & 6553600 & 203391.4182 & 7.2648 & 32.2216 & 22.4055 & fp16 & 4.0393 & -111.8644 \\
+\bottomrule
+\end{tabular}

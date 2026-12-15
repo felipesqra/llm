@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+*.pt
+/analysis/
+/checkpoints/
+/checkpoint_manifest.json
+/runs/reproducao/cache/
+/runs/reproducao_nova/

@@ -1,0 +1,53 @@
+{
+  "identity": {
+    "name": "rmsnorm_swiglu",
+    "config": {
+      "vocab_size": 16000,
+      "context_length": 256,
+      "emb_dim": 256,
+      "n_heads": 4,
+      "n_layers": 4,
+      "drop_rate": 0.1,
+      "qkv_bias": false,
+      "ffn_hidden_dim": 683
+    },
+    "settings": {
+      "seed": 123,
+      "batch_size": 128,
+      "context_length": 256,
+      "epochs": 1,
+      "learning_rate": 0.0005,
+      "initial_lr": 5e-06,
+      "min_lr": 5e-05,
+      "warmup_ratio": 0.1,
+      "weight_decay": 0.1,
+      "gradient_clip": 1.0,
+      "eval_ratio": 0.1,
+      "eval_train_batches": 5,
+      "checkpoint_freq": 100,
+      "precision": "auto",
+      "compile": true,
+      "fused": true,
+      "pin_memory": true,
+      "tf32": true,
+      "benchmark_steps": 200,
+      "benchmark_warmup": 10,
+      "benchmark_batch_size": 32,
+      "benchmark_large_batch_size": 128
+    },
+    "precision": "fp16",
+    "train_sha256": "43115c8322c8ff446615917524fb6b3d018168162b40969e56a870eaf9d8fdd3",
+    "val_sha256": "39b0ad8e0f0e04ae303c0f7feae838258b29e30ffaeb1689977c1a97f920f1c8",
+    "tokenizer_sha256": "05cd1d878f679dd7dd67fda7b962705fa1f73525c89b10935d835da9493f8bdf",
+    "total_steps": 837,
+    "tokens_budget": 27426816
+  },
+  "total_params": 11414104,
+  "active_params": 11414104,
+  "training_seconds": 176.25866728399933,
+  "wall_seconds": 226.42246006899995,
+  "peak_memory_gib": 7.2801313400268555,
+  "precision": "fp16",
+  "tokens_seen": 27426816,
+  "dropped_tokens_per_epoch": 24674
+}

@@ -1,0 +1,29 @@
+{
+  "protocol": "utf8_eot_blocos_nao_sobrepostos_v1",
+  "checkpoints": [
+    {
+      "model": "vanilla",
+      "file": "checkpoint_vanilla_optimized.pt",
+      "sha256": "8060730e7ad460c9532a02ff89464fd647ecb011f1dd623a73bbbb38b9b6d074",
+      "tokenizer_sha256": "05cd1d878f679dd7dd67fda7b962705fa1f73525c89b10935d835da9493f8bdf"
+    },
+    {
+      "model": "moe_active",
+      "file": "moe_active.pt",
+      "sha256": "dc1f26c01caaacb7956a23ad14244624d5cfb9c0d52bf3a190abe82c69817af8",
+      "tokenizer_sha256": "05cd1d878f679dd7dd67fda7b962705fa1f73525c89b10935d835da9493f8bdf"
+    },
+    {
+      "model": "moe_total",
+      "file": "moe_total.pt",
+      "sha256": "ef06980c69a23793d6a8dfd39f0d3adfc7b8972a60f8df1dde99410369b41bce",
+      "tokenizer_sha256": "05cd1d878f679dd7dd67fda7b962705fa1f73525c89b10935d835da9493f8bdf"
+    },
+    {
+      "model": "rmsnorm_swiglu",
+      "file": "checkpoint_rmsnorm_swiglu.pt",
+      "sha256": "5eebbe3475556d70ff2b78e4223fa313e1966be4d5e7ee53dc140d724b706852",
+      "tokenizer_sha256": "05cd1d878f679dd7dd67fda7b962705fa1f73525c89b10935d835da9493f8bdf"
+    }
+  ]
+}

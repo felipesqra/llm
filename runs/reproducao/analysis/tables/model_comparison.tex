@@ -1,0 +1,10 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+model & step & tokens & train\_loss & val\_loss & perplexity & total\_params & active\_params & wall\_seconds & peak\_memory\_gib & effective\_tokens\_s \\
+\midrule
+vanilla & 837.0000 & 27426816.0000 & 5.4975 & 5.5085 & 246.7766 & 11414016 & 11414016 & 181.1174 & 7.2658 & 151431.1174 \\
+moe\_active & 837.0000 & 27426816.0000 & 5.4090 & 5.4205 & 225.9859 & 17700288 & 11415024 & 281.6598 & 8.9897 & 97375.6808 \\
+moe\_total & 837.0000 & 27426816.0000 & 5.5664 & 5.5773 & 264.3555 & 11412960 & 9843192 & 245.0806 & 8.5348 & 111909.3538 \\
+rmsnorm\_swiglu & 837.0000 & 27426816.0000 & 5.4093 & 5.4226 & 226.4655 & 11414104 & 11414104 & 224.6264 & 7.2801 & 122099.7148 \\
+\bottomrule
+\end{tabular}
